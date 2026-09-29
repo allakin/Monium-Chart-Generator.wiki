@@ -27,7 +27,7 @@ cp "../Monium Chart Generator/wiki/"*.md .
 
 # 3. Commit и push
 git add .
-git commit -m "Add full plugin documentation v2.0"
+git commit -m "Add full plugin documentation"
 git push origin master
 ```
 
@@ -52,7 +52,6 @@ git push origin master
 | `Styling.md` | Справочник по стилям |
 | `Tips-and-Tricks.md` | Типовые сценарии |
 | `Troubleshooting.md` | Частые проблемы и решения |
-| `Release-Notes.md` | История версий (v2.0) |
 | `For-Developers.md` | Гайд для разработчиков |
 
 ## Соглашения

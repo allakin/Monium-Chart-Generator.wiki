@@ -24,13 +24,13 @@
 | События (top/bottom event bars) | [[Events]] |
 | Кастомизация цветов и стилей | [[Styling]] |
 
+## 📋 Версии и история изменений
+
+Актуальная версия плагинов — в [README репозитория](https://github.com/allakin/Monium-Chart-Generator#readme), все версии и их описания — на странице [Releases](https://github.com/allakin/Monium-Chart-Generator/releases).
+
 ## 🆘 Что-то не работает?
 
 См. [[Troubleshooting]].
-
-## 📋 История изменений
-
-См. [[Release-Notes]].
 
 ## 🛠 Для разработчиков
 

@@ -110,4 +110,3 @@ node --check "Monium all charts generator/code.js"
 
 - `CHART_STYLE_GUIDE.md` — детальная спецификация всех стилей и паттернов.
 - `MERGE_GUIDE.md` — процедура мерджа.
-- [[Release-Notes]] — что было сделано в каждой версии.

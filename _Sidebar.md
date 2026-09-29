@@ -22,5 +22,4 @@
 - [[Troubleshooting]]
 
 **Разное**
-- [[Release-Notes]]
 - [[For-Developers]]
