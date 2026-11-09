@@ -3,6 +3,7 @@
 **Начало работы**
 - [[Installation]]
 - [[Monium-All-Charts-Generator]]
+- [[Whats-New]]
 
 **Типы графиков**
 - [[Chart-Line]]
@@ -11,6 +12,8 @@
 - [[Chart-Pie]]
 
 **Возможности**
+- [[Axis-Values-and-Units]]
+- [[Series-Colors]]
 - [[Legend]]
 - [[Copy-Paste]]
 - [[Get-values-from-chart]]

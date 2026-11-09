@@ -45,6 +45,9 @@ git push origin master
 | `Chart-Bar.md` | Документация Chart Bar |
 | `Chart-Pie.md` | Документация Chart Pie |
 | `Monium-All-Charts-Generator.md` | Документация объединённого плагина |
+| `Whats-New.md` | Что нового по версиям — для пользователей |
+| `Axis-Values-and-Units.md` | Значения осей, большие числа (`100 000`, `k`/`kk`), Y и X unit |
+| `Series-Colors.md` | Пикер цветов серий |
 | `Legend.md` | Подробно про легенду |
 | `Copy-Paste.md` | Подробно про точное копирование |
 | `Get-values-from-chart.md` | Редактирование существующих графиков |
